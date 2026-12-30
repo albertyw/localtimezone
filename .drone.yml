@@ -30,6 +30,7 @@ trigger:
   event:
     exclude:
       - cron
+      - tag
 
 ---
 kind: pipeline
